@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airline Reservation System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">CMPE 275 Spring Boot API</p>
+                <h1>Airline Reservation System</h1>
+                <p class="lead">
+                    Manage passengers, flights, and reservations from a clean browser landing page.
+                    The API is still available at the same routes, and Swagger is enabled for exploration.
+                </p>
+                <div class="hero-actions">
+                    <a class="button primary" href="/swagger-ui.html">Open Swagger</a>
+                    <a class="button secondary" href="#endpoints">View Endpoints</a>
+                </div>
+            </div>
+            <aside class="status-card">
+                <div class="status-badge">Running locally</div>
+                <div class="status-grid">
+                    <div>
+                        <span class="status-label">API Root</span>
+                        <span class="status-value">/passenger, /flight, /reservation</span>
+                    </div>
+                    <div>
+                        <span class="status-label">Docs</span>
+                        <span class="status-value">/swagger-ui.html</span>
+                    </div>
+                    <div>
+                        <span class="status-label">Default Port</span>
+                        <span class="status-value">8081 in this session</span>
+                    </div>
+                    <div>
+                        <span class="status-label">Database</span>
+                        <span class="status-value">H2 fallback locally, MySQL via env vars</span>
+                    </div>
+                </div>
+            </aside>
+        </header>
+
+        <main>
+            <section class="cards" id="endpoints">
+                <article class="card">
+                    <span class="card-kicker">Passengers</span>
+                    <h2>Passenger APIs</h2>
+                    <ul>
+                        <li>GET /passenger/{id}</li>
+                        <li>POST /passenger</li>
+                        <li>PUT /passenger/{id}</li>
+                        <li>DELETE /passenger/{id}</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <span class="card-kicker">Flights</span>
+                    <h2>Flight APIs</h2>
+                    <ul>
+                        <li>GET /flight/{flightNumber}</li>
+                        <li>POST /flight/{flightNumber}</li>
+                        <li>DELETE /airline/{flightNumber}</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <span class="card-kicker">Reservations</span>
+                    <h2>Reservation APIs</h2>
+                    <ul>
+                        <li>GET /reservation/{number}</li>
+                        <li>POST /reservation</li>
+                        <li>DELETE /reservation/{number}</li>
+                        <li>GET /reservation</li>
+                    </ul>
+                </article>
+            </section>
+
+            <section class="panel">
+                <div>
+                    <p class="eyebrow">Getting started</p>
+                    <h2>Use the service right away</h2>
+                </div>
+                <ol class="steps">
+                    <li>Open Swagger to inspect request parameters and sample outputs.</li>
+                    <li>Use the REST endpoints to create passengers, flights, and reservations.</li>
+                    <li>Configure MySQL through environment variables before deploying to Render.</li>
+                </ol>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
